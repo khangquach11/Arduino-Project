@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "author": "Tam Le",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-mega", "id": "mega", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -134.1, "left": 215.4, "attrs": {} }
+  ],
+  "connections": [
+    [ "mega:2", "dht1:SDA", "green", [ "v0" ] ],
+    [ "dht1:VCC", "mega:5V", "red", [ "v9.6", "h172.8", "v220.8", "h-240" ] ],
+    [ "dht1:GND", "mega:GND.2", "black", [ "v0", "h153.6", "v220.8", "h-240" ] ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "author": "Tam Le",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-mega", "id": "mega", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -118.8,
+      "left": 80.6,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -118.8,
+      "left": 119,
+      "attrs": { "color": "limegreen" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": -118.8,
+      "left": 157.4,
+      "attrs": { "color": "cyan" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": -52.8,
+      "left": 66.65,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -52.8,
+      "left": 105.05,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -52.8,
+      "left": 143.45,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -141.6,
+      "left": 193.8,
+      "attrs": { "volume": "0.1" }
+    },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -153.3, "left": 292.2, "attrs": {} }
+  ],
+  "connections": [
+    [ "r3:1", "led1:C", "green", [ "h0" ] ],
+    [ "r1:1", "led2:C", "green", [ "h0" ] ],
+    [ "r2:1", "led3:C", "green", [ "h0" ] ],
+    [ "led1:A", "mega:13", "green", [ "v57.6", "h19.2" ] ],
+    [ "led2:A", "mega:12", "green", [ "v67.2", "h-9.6" ] ],
+    [ "led3:A", "mega:11", "green", [ "v67.2", "h-28.8" ] ],
+    [ "r3:2", "mega:GND.1", "green", [ "h0" ] ],
+    [ "r1:2", "mega:GND.1", "green", [ "h0" ] ],
+    [ "r2:2", "mega:GND.1", "green", [ "h0" ] ],
+    [ "bz1:1", "mega:GND.1", "green", [ "v48", "h-96" ] ],
+    [ "bz1:2", "mega:10", "green", [ "v48", "h-0.4" ] ],
+    [ "dht1:VCC", "mega:5V", "red", [ "v19.2", "h96", "v230.4", "h9.6" ] ],
+    [ "dht1:SDA", "mega:3", "green", [ "v28.8", "h-86.3" ] ],
+    [ "dht1:GND", "mega:GND.3", "black", [ "v19.2", "h67.2", "v230.4", "h-220.8" ] ]
+  ],
+  "dependencies": {}
+}
